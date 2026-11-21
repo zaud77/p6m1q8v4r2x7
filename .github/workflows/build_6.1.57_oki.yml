@@ -1,5 +1,5 @@
 name: 6.1.57 · SM8650 OKI
-run-name: 6.1.57 · SM8650 · ${{ inputs.device_serial }} · ${{ inputs.build_request_id }}
+run-name: 6.1.57 · SM8650 · ${{ inputs.build_request_id }}
 'on':
   workflow_dispatch:
     inputs:

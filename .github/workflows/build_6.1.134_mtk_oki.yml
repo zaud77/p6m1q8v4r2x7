@@ -1,5 +1,5 @@
 name: 6.1.134 · MT6989 OKI
-run-name: 6.1.134 · MT6989 · ${{ inputs.device_serial }} · ${{ inputs.build_request_id }}
+run-name: 6.1.134 · MT6989 · ${{ inputs.build_request_id }}
 'on':
   workflow_dispatch:
     inputs:
